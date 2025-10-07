@@ -1,0 +1,28 @@
+---
+title: "Andrew Maccini"
+subtitle: "Senior Muma College of Business"
+# `profile.jpg` photo by Jan Tinneberg on https://unsplash.com
+image: PXL_20250620_051034733.MP.jpg
+about: # https://quarto.org/docs/websites/website-about.html
+  template: trestles
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com
+---
+
+Here is some information about me.
+
+ 
+I am 21 years old and I'm currently in my senior year at USF and I'm majoring in Risk Management and Insurance. I'm born and raised in Parrish Florida and I've grown up fishing, boating, and hunting. I'm an avid runner and I'm striving to qualify for the Boston marathon next year.
+
+## Education
+
+University of South Florida, City Tampa \| Location Tampa FL \| Aug 2023 - May 2026
+
+## Experience
+
+Workplace \ Freedom Boat Club| Job title \ Dockmaster| July 2023 - present
